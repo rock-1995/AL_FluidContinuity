@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework><LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable><ImplicitUsings>enable</ImplicitUsings><NoWarn>CS8632</NoWarn>
+    <AssemblyName>AL_FluidContinuity</AssemblyName><Version>0.1.40</Version>
+    <Deterministic>true</Deterministic><DebugType>none</DebugType>
+    <PathMap>$(MSBuildProjectDirectory)=/_/AL_FluidContinuity</PathMap>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NuGetAudit>false</NuGetAudit><CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <GameRoot Condition="'$(GameRoot)' == ''">$(AL_GAME_ROOT)</GameRoot>
+    <InteropDir>$(GameRoot)\BepInEx\interop-AmanatsuLocation\interop</InteropDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Shaders\hairfilm.bundle" LogicalName="AL_FluidContinuity.hairfilm" />
+    <EmbeddedResource Include="Shaders\slimehighlight.bundle" LogicalName="AL_FluidContinuity.slimehighlight" />
+    <EmbeddedResource Include="Shaders\slimereflection.bundle" LogicalName="AL_FluidContinuity.slimereflection" />
+    <EmbeddedResource Include="Shaders\particlefluid.bundle" LogicalName="AL_FluidContinuity.particlefluid" />
+    <Reference Include="$(GameRoot)\BepInEx\core\MonoMod.RuntimeDetour.dll"><Private>false</Private></Reference>
+    <Reference Include="$(GameRoot)\BepInEx\core\BepInEx.Core.dll;$(GameRoot)\BepInEx\core\BepInEx.Unity.IL2CPP.dll;$(GameRoot)\BepInEx\core\BepInEx.Unity.Common.dll;$(GameRoot)\BepInEx\core\0Harmony.dll;$(GameRoot)\BepInEx\core\Il2CppInterop.Runtime.dll"><Private>false</Private></Reference>
+    <Reference Include="$(InteropDir)\*.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
