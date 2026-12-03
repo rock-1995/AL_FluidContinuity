@@ -11,6 +11,10 @@ AL Fluid Continuity extends the fluid effects in **AmanatsuLocation**. Droplets 
 
 ## Installation
 
+The optional F1 settings window requires the **IL2CPP build** of [BepInEx Configuration Manager](https://github.com/BepInEx/BepInEx.ConfigurationManager/releases)
+and the AL IMGUI patcher from [AL BepisPlugins r21.1.4.1](https://github.com/IllusionMods/BepisPlugins/releases/tag/r21.1.4.1).
+Place `AL_IMGUIModule.Il2Cpp.CoreCLR.Patcher.dll` in `BepInEx/patchers/`.
+
 1. Install **BepInEx 6 IL2CPP** for AmanatsuLocation.
 2. Close the game and extract the install ZIP from the [latest release](https://github.com/rock-1995/AL_FluidContinuity/releases/latest) into the game folder. The DLL goes in `BepInEx/plugins/AL_FluidContinuity/`. On upgrades, replace the previous DLL.
 3. Restart the game. With **BepInEx Configuration Manager**, press **F1** and open **AL Fluid Continuity**.
